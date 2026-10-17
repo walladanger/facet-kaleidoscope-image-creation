@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Facet",
+      "hasCanvas": true,
+      "bodyTextLen": 377,
+      "bodyTextHash": "cc52a38663adbd9170b166da37ceb86306ba095fbe56402a7aa34808df8b7573",
+      "bodyTextPrefix": "Facet kaleidoscope Facet Pointer Waiting — Finger or mouse posit",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Facet",
+      "hasCanvas": true,
+      "bodyTextLen": 379,
+      "bodyTextHash": "b7d85f13be0904dbd5d76ffe4b3475f8d23294f2ea3ab5bfaea41c2a9d751959",
+      "bodyTextPrefix": "Facet kaleidoscope Facet Pointer Waiting — Move across the field",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
