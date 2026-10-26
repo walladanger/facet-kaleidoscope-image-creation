@@ -37,11 +37,13 @@ npm install
 npm run dev
 ```
 
-To build for production and run tests:
+To build for production (which also runs `npm run db:migrate`) and run checks:
 
 ```sh
 npm run build
-npm run test
+npm run typecheck
+npm run lint
+npm test
 ```
 
 ## Configuration
@@ -49,7 +51,7 @@ npm run test
 | Variable | Purpose | Default |
 | --- | --- | --- |
 | `DATABASE_URL` | Neon connection string when deployed (optional — PGLite fallback if unset). | None |
-| `VITE_AUTH_ENABLED` | Flag for enabling authentication. Set to "true" or omit to enable real auth. | `"false"` |
+| `VITE_AUTH_ENABLED` | Flag for enabling authentication. | `"true"` |
 
 ## Screenshots
 
